@@ -212,6 +212,7 @@ En esta sección encontrarás las herramientas clave e indispensables en múltip
 - **[Google Dorks](https://www.exploit-db.com/google-hacking-database)** - Técnicas avanzadas de búsqueda utilizando Google para encontrar información específica expuesta en la web.
 -**[Wayback Machine](https://archive.org/web/)**- Servicio que permite acceder a versiones archivadas de sitios web, útil para investigar información histórica.
 - **[Pipl](https://pipl.com/)** - Motor de búsqueda que permite encontrar información personal pública de individuos, como direcciones, perfiles sociales, etc.
+- **[UserSearch](https://usersearch.com/)** - Plataforma para investigar nombres de usuario, correos electrónicos y teléfonos, con fuentes de datos prémium integradas. Algunas búsquedas de usuarios no requieren cuenta; el acceso completo requiere una cuenta y los datos prémium son de pago.
 -  **[HaveIBeenPwned](https://haveibeenpwned.com/)** - Servicio que permite verificar si una cuenta de correo electrónico ha sido comprometida en una brecha de datos.
 - **[Intel Techniques](https://inteltechniques.com/)**- Sitio web con herramientas y recursos para realizar investigaciones OSINT en profundidad.
 - **[Email Rep](https://emailrep.io/)**- API para obtener información sobre la reputación y los detalles de una dirección de correo electrónico.
